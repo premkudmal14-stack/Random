@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>प्रथम मौलिक तीज गीत प्रतियोगिता २०२६</title>
+<meta name="description" content="प्रथम मौलिक तीज गीत प्रतियोगिता २०२६ — Osaka, Japan">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800;900&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand-mark">तीज<br><span>२०२६</span></div>
+    <div>
+      <p class="eyebrow">TEEJ COMPETITION • OSAKA</p>
+      <h1>प्रथम मौलिक तीज गीत प्रतियोगिता २०२६</h1>
+    </div>
+    <a class="top-button" href="#creator">फोटो बनाउनुहोस् ↓</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <span class="pill">11TH SEPTEMBER 2026 • OSAKA</span>
+    <h2>आफ्नो फोटो राखेर<br><strong>तीज गीत प्रतियोगिता २०२६</strong><br>को ब्यानर बनाउनुहोस्।</h2>
+    <p>तपाईंको फोटो गोल्ड सर्कलभित्र राखेर तयार भएको square social banner PNG मा डाउनलोड गर्नुहोस्।</p>
+    <a class="primary-button" href="#creator">फोटो छान्नुहोस्</a>
+  </div>
+  <div class="hero-art">
+    <div class="hero-glow"></div>
+    <div class="mini-banner"><img src="assets/overlay-transparent.png" alt="Event overlay"></div>
+  </div>
+</section>
+
+<section id="creator" class="creator-section">
+  <div class="section-heading">
+    <span class="section-kicker">PHOTO BANNER CREATOR</span>
+    <h2>आफ्नो फोटो राख्नुहोस्</h2>
+    <p>फोटो छान्नुहोस्, गोलो फ्रेमभित्र position मिलाउनुहोस् र तयार ब्यानर डाउनलोड गर्नुहोस्।</p>
+  </div>
+
+  <div class="creator-grid">
+    <aside class="control-card">
+      <div class="upload-zone" id="dropZone">
+        <input id="image1" type="file" accept="image/*" hidden>
+        <div class="upload-icon">＋</div>
+        <h3>फोटो अपलोड गर्नुहोस्</h3>
+        <p>JPG, PNG वा WebP<br>यहाँ drag & drop गर्न सक्नुहुन्छ</p>
+        <button class="secondary-button" id="chooseButton" type="button">फोटो छान्नुहोस्</button>
+      </div>
+
+      <div class="controls">
+        <label><span>Zoom</span><input id="zoom" type="range" min="0.65" max="2.5" step="0.01" value="1"></label>
+        <label><span>Horizontal</span><input id="offsetX" type="range" min="-650" max="650" step="1" value="0"></label>
+        <label><span>Vertical</span><input id="offsetY" type="range" min="-650" max="650" step="1" value="0"></label>
+        <button class="ghost-button" id="resetButton" type="button">Position Reset</button>
+      </div>
+
+      <button class="download-button" id="downloadButton" type="button" disabled>
+        तयार ब्यानर डाउनलोड गर्नुहोस्
+      </button>
+      <p class="privacy-note">फोटो browser मै process हुन्छ; server मा upload हुँदैन।</p>
+    </aside>
+
+    <div class="preview-card">
+      <div class="preview-toolbar">
+        <span>LIVE PREVIEW • 1:1</span>
+        <span id="status">फोटो छान्नुहोस्</span>
+      </div>
+      <div class="mobile-hint">📱 <strong>फोटो छान्नुहोस्:</strong> bounding box समातेर drag गर्नुहोस् • कुनामा समातेर resize गर्नुहोस्</div>
+          <div class="preview-stage">
+        <canvas id="bannerCanvas" width="2048" height="2048"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="event-details">
+  <div class="section-heading">
+    <span class="section-kicker">EVENT DETAILS</span>
+    <h2>प्रतियोगिताको जानकारी</h2>
+  </div>
+  <div class="detail-grid">
+    <article><span>मिति</span><strong>11TH SEPTEMBER, 2026</strong><small>शुक्रबार</small></article>
+    <article><span>समय</span><strong>2:00 PM — 9:00 PM</strong></article>
+    <article><span>Venue</span><strong>OSAKA YOUTH CENTER KOKOPLAZA</strong><small>1 Chome-13-13 Higashikanajima, Higashiyodogawa Ward, Osaka, 533-0033</small></article>
+    <article><span>सहभागिता दर्ता</span><strong>¥5,000</strong><small>टिम दर्ताको अन्तिम समय: 7 September 2026, साँझ 5:00 बजे</small></article>
+  </div>
+
+  <div class="rules-grid">
+    <article><span>प्रथम पुरस्कार</span><strong>¥77,777</strong><small>सहित प्रमाणपत्र</small></article>
+    <article><span>द्वितीय पुरस्कार</span><strong>¥55,555</strong><small>सहित प्रमाणपत्र</small></article>
+    <article><span>सान्त्वना पुरस्कार</span><strong>¥22,222</strong><small>दुई टिमलाई</small></article>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div><strong>प्रथम मौलिक तीज गीत प्रतियोगिता २०२६</strong><span>NPO法人 गल्कोट समाज जापान • क्षेत्रीय समिति कानसाई</span></div>
+  <span>© 2026</span>
+</footer>
+
+<!-- Supplied foreground overlay. It is kept at its native 2048×2048 size and is never cropped or stretched. -->
+<img id="image2" src="assets/overlay-transparent.png" alt="" hidden>
+<script src="script.js"></script>
+</body>
+</html>
